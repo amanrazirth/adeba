@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Document</title>
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+          <link rel="stylesheet" href="index.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="https://www.instagram.com/ade.ba._/#"><h1 id="Adeba">Hi Adeba!</h1></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#m1">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#m2">CHODYANGAL</a></li>
+          <li class="nav-item"><a class="nav-link" href="#atlast1">Atlast</a></li>
+          <li class="nav-item"><a class="nav-link disabled">Disabled</a></li>
+          
+        </ul>
+      </div>
+      <!-- Day/Night Toggle Button -->
+  <div class="mode-toggle text-end p-3">
+    <button id="modeBtn" class="btn btn-dark">🌙 Night Mode</button>
+  </div>
+    </div>
+  </nav>
+
+  
+
+  <!-- Main Content -->
+  <div class="container mt-5" id="m1">
+    <h1>Communication skill training </h1>
+    <div class="content">
+      <p>Effective communication is a vital skill that can significantly impact both personal and professional relationships. Here are some key aspects of communication skill training:</p>
+    </div>
+  </div>
+
+  <div class="container mt-5" id="m2">
+    <ul>
+      <li>ആദ്യമായി മടി എന്നുള്ളത് ഒരു തോന്നലാണ് എന്ന് മനസ്സിലാക്കുക</li>
+      <hr>
+      <div class="content2">
+        <h3>What happens when we play table tennis and the other player stops hitting , the ball won't move on right?</h3>
+      </div>
+      <li>So conversation is like the ball here , means two sides should be hitting on it (otherwise the continuity will end)</li>
+      <br>
+      <li>ചോദ്യങ്ങൾ ആരെയും ബുദ്ധിമുട്ടിക്കുന്നില്ല SO നിങ്ങൾക്ക് എപ്പോഴും ചോദ്യങ്ങൾ ഉണ്ടായിരിക്കണം.</li>
+    </ul>
+  </div>
+
+  <div class="button1"><a href="#c1">വരൂ... കുറച്ച് ചോദ്യങ്ങൾ പരിചയപ്പെടാം 🤝</a></div>
+
+  <div class="chodyangal" id="c1">
+    <div>
+      <ol>
+        <li>hi evda kanan illallo</li>
+        <li>sugam anoo?</li>
+        <li>entha parvadi?</li>
+        <li>vallom kazhicho? if (kazhichu){<br>
+          ask : "entha kazhiche?"<br>
+          } else { athentha kazhikkanjee? <br>
+          }<br>
+        </li>
+        <li>enntha avastha post anoo?</li>
+      </ol>
+    </div>
+  </div>
+  <div id="atlast1" class="atlast">
+ <h3>പറഞ്ഞതെല്ലാം മനസ്സിലായി കാണും എന്ന് വിചാരിക്കുന്നു</h3>
+    <h1>Thank You</h1>
+    
+
+  </div>
+  
+    <footer class="footer text-white text-center py-4">
+    <div class="container">
+      <p class="mb-2">Connect with me</p>
+      <div class="social-icons mb-2">
+        <a href="https://www.linkedin.com/in/mohammadrazi/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B20x3T8EZSvm1oyXhGucJBQ%3D%3D" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+        <a href="https://www.instagram.com/raziforreal/" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="https://github.com/amanrazirth" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+        <a href="amarazirth@gmail.com"><i class="fas fa-envelope fa-2x"></i></a>
+      </div>
+      <p class="mb-0">&copy; 2025 Aman Razi | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    const modeBtn = document.getElementById("modeBtn");
+    const body = document.body;
+
+    // Default mode
+    body.classList.add("day-mode");
+
+    modeBtn.addEventListener("click", () => {
+      if (body.classList.contains("day-mode")) {
+        body.classList.remove("day-mode");
+        body.classList.add("night-mode");
+        modeBtn.textContent = "☀️ Day Mode";
+        modeBtn.classList.remove("btn-dark");
+        modeBtn.classList.add("btn-light");
+      } else {
+        body.classList.remove("night-mode");
+        body.classList.add("day-mode");
+        modeBtn.textContent = "🌙 Night Mode";
+        modeBtn.classList.remove("btn-light");
+        modeBtn.classList.add("btn-dark");
+      }
+    });
+  </script>
+</body>
+</html>
